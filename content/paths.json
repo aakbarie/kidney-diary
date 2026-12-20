@@ -1,0 +1,151 @@
+{
+  "reviewed": "Draft. Not yet clinically reviewed.",
+  "paths": [
+    {
+      "slug": "ckd",
+      "signs": "all",
+      "title": "Kidney disease before dialysis",
+      "short": "Stages, eGFR, and what helps slow it down.",
+      "lead": "Most people with chronic kidney disease (CKD) never need dialysis. What you do at home, especially with blood pressure, can make a real difference.",
+      "what": [
+        "CKD means your kidneys have been damaged for at least three months and filter less well than they should. Diabetes and high blood pressure are the most common causes.",
+        "Doctors group CKD into stages 1 to 5 using your eGFR, a number on your blood test that estimates how well your kidneys filter. Higher is better. Stage 5 is kidney failure.",
+        "Another common test checks for protein (albumin) in your urine. Less protein usually means less strain on the kidneys."
+      ],
+      "day": [
+        "For many people, early CKD causes no symptoms at all. That makes it easy to put off, and that's why tracking helps.",
+        "A typical week might include taking blood pressure medicines, watching salt, checking blood sugar if you have diabetes, and a few lab visits a year."
+      ],
+      "track": [
+        ["Blood pressure", "The single biggest thing most people can influence. Bring a week of home readings to visits."],
+        ["Weight", "Sudden gains can mean fluid. Steady changes help your team adjust medicines."],
+        ["Lab results", "eGFR, potassium and urine protein over time show the direction things are going."],
+        ["Blood sugar", "If you have diabetes, steady control protects your kidneys."]
+      ],
+      "ask": [
+        "What stage is my kidney disease, and has it changed?",
+        "What blood pressure should I aim for at home?",
+        "Are any of my medicines or over-the-counter painkillers hard on my kidneys?",
+        "Should I see a dietitian?",
+        "When should we start talking about treatment options, just in case?"
+      ]
+    },
+    {
+      "slug": "pd",
+      "signs": "pd",
+      "title": "Home peritoneal dialysis (PD)",
+      "short": "Dialysis at home, overnight on a cycler or with daytime exchanges.",
+      "lead": "PD lets you do dialysis at home, often while you sleep. It asks for a daily routine, and a few numbers each morning tell you and your team how it's going.",
+      "what": [
+        "PD uses the lining of your belly (the peritoneum) as a filter. A soft tube called a catheter lets dialysis fluid flow in, sit for a while (the dwell), and drain out with waste and extra fluid.",
+        "With a cycler (APD or CCPD), a machine does the exchanges overnight. With CAPD, you do exchanges by hand during the day.",
+        "Stronger solutions (for example 2.5% or 4.25%) pull off more fluid. Your team decides which you use and when."
+      ],
+      "day": [
+        "Many people on a cycler follow the same rhythm: wake up and unhook, weigh, check the cycler's numbers, go about the day, then hook up again at night.",
+        "Those two moments, unhooking and hooking up, are the natural times to log your numbers. It takes less than a minute."
+      ],
+      "track": [
+        ["Weight", "Weigh after your morning drain, in similar clothes. A jump of 1 kg (about 2 lb) is roughly 1 liter of fluid."],
+        ["Blood pressure", "Fluid often pushes it up. Morning and evening readings help."],
+        ["Fluid removed (UF)", "Your cycler shows it. Lower than usual for several days, with weight going up, is worth a call."],
+        ["Initial drain and average dwell", "Your cycler shows these too. Changes can point to drain problems."],
+        ["Drain fluid", "It should be clear. Cloudy fluid needs a call the same day."],
+        ["Exit site", "Redness, pain or pus where the catheter leaves your skin can mean infection."]
+      ],
+      "ask": [
+        "What weight and blood pressure range should I aim for?",
+        "When should I use a stronger solution, and when should I call first?",
+        "What fluid removed (UF) numbers should worry me?",
+        "Who do I call at night or on weekends?",
+        "How should I care for my exit site?"
+      ]
+    },
+    {
+      "slug": "hd",
+      "signs": "hd",
+      "title": "Hemodialysis (HD), home or in-center",
+      "short": "Dialysis through a machine, in a center or at home.",
+      "lead": "Hemodialysis cleans your blood through a machine. Between sessions, fluid and potassium build up, so what you drink and eat on your days off matters a lot.",
+      "what": [
+        "HD pumps your blood through a filter called a dialyzer and back into your body. Your access, usually a fistula or graft in your arm, or sometimes a catheter, makes this possible.",
+        "In-center HD is usually three sessions a week of about four hours. Home HD is often shorter and more frequent, which can be gentler on the body.",
+        "The center weighs you before and after each session. The difference is how much fluid was removed."
+      ],
+      "day": [
+        "Many people feel washed out after a session and need rest. The long gap over the weekend is often the hardest on the body.",
+        "Fluid limits can be the toughest part: thirst doesn't follow the rules. Small cups, ice chips and sugar-free gum help some people."
+      ],
+      "track": [
+        ["Weight between sessions", "Shows how much fluid you're carrying into your next treatment."],
+        ["What you drink", "Counting cups helps you stay within your fluid limit."],
+        ["Blood pressure", "Can swing before and after treatment."],
+        ["How you feel after treatment", "Cramps, dizziness or exhaustion are worth telling your team about."],
+        ["Your access", "Check the buzz (thrill) in your fistula or graft every day."]
+      ],
+      "ask": [
+        "What is my target (dry) weight, and how much can I gain between sessions?",
+        "What is my daily fluid limit?",
+        "Which foods are highest in potassium and phosphorus for me?",
+        "Could home dialysis or a different schedule suit me better?",
+        "What should I do if my access stops buzzing?"
+      ]
+    },
+    {
+      "slug": "transplant",
+      "signs": "tx",
+      "title": "Life with a kidney transplant",
+      "short": "Medicines on time, labs, and watching for rejection.",
+      "lead": "A transplant can free you from dialysis. Keeping the new kidney healthy means taking anti-rejection medicines on time, every day, for as long as it works.",
+      "what": [
+        "A transplanted kidney comes from a living or deceased donor. Your old kidneys usually stay where they are.",
+        "Your immune system sees the new kidney as foreign. Anti-rejection medicines (immunosuppressants) calm it down, which also makes infections more likely.",
+        "Frequent blood tests at first, then less often, check your kidney function (creatinine) and medicine levels (for example tacrolimus)."
+      ],
+      "day": [
+        "Medicine timing becomes part of the day, often twice a day at set times. Alarms and a checklist help.",
+        "As months and years pass and things go well, it gets easy to relax. Steady habits are what protect the kidney long term."
+      ],
+      "track": [
+        ["Medicines taken", "On time, every time. A missed or vomited dose needs a call for advice."],
+        ["Blood pressure", "High blood pressure strains the new kidney."],
+        ["Temperature", "A fever can be the first sign of infection or rejection."],
+        ["Weight and urine", "Swelling or much less urine than usual needs a call."],
+        ["Lab results", "Creatinine and medicine levels show how the kidney is doing."]
+      ],
+      "ask": [
+        "What should I do if I miss a dose?",
+        "Which medicines, supplements and foods interfere with my anti-rejection medicines?",
+        "What creatinine level is normal for me?",
+        "Which vaccines are safe for me, and which should I avoid?",
+        "How do I lower my risk of skin cancer and infections?"
+      ]
+    },
+    {
+      "slug": "caregivers",
+      "signs": "all",
+      "title": "For caregivers",
+      "short": "For the partners, parents and children who help.",
+      "lead": "Many people on dialysis have someone who sets up the machine, keeps the log, or drives to appointments. If that's you, this page is for you.",
+      "what": [
+        "Caregivers often take on a lot: learning treatments, tracking numbers, managing medicines, and noticing when something is off.",
+        "You are part of the care team. It's okay to ask the nurses and doctors your own questions."
+      ],
+      "day": [
+        "Caregiving can be tiring and lonely. Burnout is common and not a failure.",
+        "Share the load where you can. Ask the care team about respite options, social workers and support groups."
+      ],
+      "track": [
+        ["The same numbers", "Kidney Diary works on the patient's phone, so whoever is helping can log on their behalf."],
+        ["Questions as they come up", "Jot them in the notes so they make it to the next visit."],
+        ["How you're doing", "Your sleep, stress and health matter too."]
+      ],
+      "ask": [
+        "What should I watch for, and when should I call?",
+        "Can I join appointments or training sessions?",
+        "Is there a social worker who can help with practical or financial questions?",
+        "Are there support groups for caregivers nearby or online?"
+      ]
+    }
+  ]
+}

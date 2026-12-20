@@ -3,66 +3,104 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Kidney Diary · Free, private daily tracking for kidney patients</title>
-    <meta name="description" content="Plain guides for living with kidney disease, and a free app that keeps your daily numbers private on your phone." />
+    <title>Kidney Diary · Plain guides and a private daily log for kidney patients</title>
+    <meta name="description" content="Free, plain-language guides for kidney disease, dialysis and transplant, and a daily log app that keeps your numbers private on your phone." />
+    <meta name="theme-color" content="#1f5f8b" />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-head">
-      <a class="brand" href="/">Kidney Diary</a>
-      <nav aria-label="Main">
-        <a href="/start/">Start here</a>
-        <a href="/warning-signs/">Warning signs</a>
-        <a href="/the-app/">The app</a>
-        <a href="/privacy/">Privacy</a>
-      </nav>
+      <div class="wrap">
+        <a class="brand" href="/"><img src="/assets/icon.svg" alt="" width="32" height="32" /> Kidney Diary</a>
+        <nav aria-label="Main">
+          <a href="/start/">Your path</a>
+          <a href="/living/">Living with it</a>
+          <a href="/warning-signs/">Warning signs</a>
+          <a href="/printables/">Printables</a>
+          <a href="/the-app/">The app</a>
+        </nav>
+      </div>
     </header>
-    <main id="content">
+    <main id="content" class="wrap">
 <section class="hero">
-  <h1>Living with kidney disease is a lot of work. This makes one part of it easier.</h1>
-  <p class="lead">Plain guides for every stage, and a free app that keeps your daily numbers on your phone, not on our servers.</p>
-  <p><a class="btn" href="https://kidney-diary-app.netlify.app/">Open the free app</a> <a class="btn ghost" href="/start/">Read the guides</a></p>
-</section>
-
-<section class="grid3">
-  <div class="card">
-    <h2>About 30 seconds a day</h2>
-    <p>Log weight, blood pressure and your dialysis numbers when you unhook in the morning. Skip a day? Nothing breaks, nothing nags.</p>
+  <div class="hero-text">
+    <p class="eyebrow">Free for patients and families</p>
+    <h1>Kidney disease takes a lot out of you. This gives a little back.</h1>
+    <p class="lead">Plain guides for every stage, and a daily log that takes about 30 seconds and keeps your numbers on your phone, not on anyone's server.</p>
+    <p><a class="btn" href="https://kidney-diary-app.netlify.app/">Open the free app</a> <a class="btn ghost" href="/start/">Find your path</a></p>
   </div>
-  <div class="card">
-    <h2>Only you see it</h2>
-    <p>Your data is encrypted and stays on your phone. No account, no email, no tracking. Your care team sees it only if you share it.</p>
-  </div>
-  <div class="card">
-    <h2>Ready for clinic</h2>
-    <p>One tap makes a one-page summary of the last month to print, save as a PDF or show on your phone at your visit.</p>
-  </div>
+  <figure class="phone">
+    <img src="/assets/screens/today.png" width="390" height="780" alt="The app's Today screen showing boxes for weight, blood pressure and fluid removed, with a note that only the patient sees the data." />
+  </figure>
 </section>
 
 <section>
-  <h2>Who it’s for</h2>
-  <ul class="pills">
-    <li><a href="/start/#pd">Home peritoneal dialysis</a></li>
-    <li><a href="/start/#hd">Hemodialysis, home or in-center</a></li>
-    <li><a href="/start/#ckd">Kidney disease before dialysis</a></li>
-    <li><a href="/start/#tx">Kidney transplant</a></li>
-    <li><a href="/start/#caregivers">Caregivers</a></li>
-  </ul>
+  <h2 class="section-title">Find your path</h2>
+  <div class="paths"><a class="path-card" href="/ckd/"><strong>Kidney disease before dialysis</strong><span>Stages, eGFR, and what helps slow it down.</span></a><a class="path-card" href="/pd/"><strong>Home peritoneal dialysis (PD)</strong><span>Dialysis at home, overnight on a cycler or with daytime exchanges.</span></a><a class="path-card" href="/hd/"><strong>Hemodialysis (HD), home or in-center</strong><span>Dialysis through a machine, in a center or at home.</span></a><a class="path-card" href="/transplant/"><strong>Life with a kidney transplant</strong><span>Medicines on time, labs, and watching for rejection.</span></a><a class="path-card" href="/caregivers/"><strong>For caregivers</strong><span>For the partners, parents and children who help.</span></a></div>
 </section>
 
-<section class="card warn">
-  <h2>Know when to call your clinic</h2>
-  <p>Some signs need a call the same day, such as cloudy PD drain fluid, fever, or trouble breathing.</p>
-  <p><a href="/warning-signs/">See the warning signs</a></p>
+<section class="band">
+  <div class="grid3">
+    <div>
+      <h3>Made for tired days</h3>
+      <p>Two short moments: when you unhook in the morning and when you hook up at night. No required fields, no streaks, no guilt.</p>
+    </div>
+    <div>
+      <h3>Private by design</h3>
+      <p>No account and no email. Your entries are encrypted and stay on your phone. Your care team sees them only if you share.</p>
+    </div>
+    <div>
+      <h3>Ready for clinic</h3>
+      <p>One tap makes a one-page summary of the last month: averages, days that needed attention, and your questions.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card warn split">
+  <div>
+    <h2>Know when to call</h2>
+    <p>Cloudy PD drain fluid, a fever, or trouble breathing need a call to your clinic the same day.</p>
+  </div>
+  <p><a class="btn danger" href="/warning-signs/">See all warning signs</a></p>
+</section>
+
+<section>
+  <h2 class="section-title">Living with it</h2>
+  <div class="grid3 tiles">
+    <a class="tile-link" href="/living/#fluid"><strong>Fluid</strong><span>Why weight jumps, and what helps with thirst.</span></a>
+    <a class="tile-link" href="/living/#food"><strong>Food</strong><span>Salt, potassium, phosphorus and protein in plain words.</span></a>
+    <a class="tile-link" href="/living/#energy"><strong>Energy and mood</strong><span>Tiredness is real. Some things help.</span></a>
+  </div>
+  <p><a href="/living/">All topics</a></p>
+</section>
+
+<section class="card">
+  <h2>Prefer paper?</h2>
+  <p>Print a blank PD flowsheet, a daily log, or a list of questions for your next visit.</p>
+  <p><a href="/printables/">Go to printables</a></p>
 </section>
 
     </main>
     <footer class="site-foot">
-      <p>Kidney Diary is free and has no ads, no cookies and no trackers.</p>
-      <p>This site gives general information, not medical advice. Always follow your care team’s instructions. Content is a draft and has not yet been clinically reviewed.</p>
-      <p>© 2026 Kidney Diary · <a href="/privacy/">Privacy</a> · <a href="/for-care-teams/">For care teams</a></p>
+      <div class="wrap foot-grid">
+        <div>
+          <p class="brand-foot">Kidney Diary</p>
+          <p>Free. No ads, no cookies, no trackers.</p>
+        </div>
+        <nav aria-label="Footer">
+          <a href="/start/">Your path</a>
+          <a href="/living/">Living with it</a>
+          <a href="/warning-signs/">Warning signs</a>
+          <a href="/printables/">Printables</a>
+          <a href="/the-app/">The app</a>
+          <a href="/for-care-teams/">For care teams</a>
+          <a href="/about/">About</a>
+          <a href="/privacy/">Privacy</a>
+        </nav>
+        <p class="disclaimer">This site gives general information, not medical advice. Always follow your own care team. All content is a draft and has not yet been clinically reviewed. If you think it is an emergency, call 911.</p>
+      </div>
     </footer>
   </body>
 </html>

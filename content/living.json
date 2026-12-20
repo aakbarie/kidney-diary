@@ -1,0 +1,64 @@
+{
+  "reviewed": "Draft. Not yet clinically reviewed.",
+  "topics": [
+    {
+      "id": "fluid",
+      "title": "Fluid",
+      "body": [
+        "When kidneys can't remove extra water, it builds up as swelling, higher blood pressure and, at worst, fluid in the lungs.",
+        "Your daily weight is the best home measure of fluid. A quick gain of 1 kg (about 2 lb) is roughly 1 liter.",
+        "Everything that is liquid at room temperature counts toward a fluid limit: soup, ice, jelly, ice cream.",
+        "Salt makes you thirsty. Cutting salt is often the easiest way to drink less."
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food: salt, potassium, phosphorus, protein",
+      "body": [
+        "Salt (sodium): less salt helps blood pressure and thirst. Processed and restaurant foods carry most of it.",
+        "Potassium: kidneys remove it, and high levels affect your heartbeat. Bananas, oranges, potatoes, tomatoes and many salt substitutes are high.",
+        "Phosphorus: builds up and weakens bones. Dairy, colas and processed foods with \"phos\" additives are common sources. Many people take binders with meals.",
+        "Protein: needs differ. People on dialysis often need more; people with earlier CKD may be advised to eat less. A renal dietitian can tailor this to you."
+      ]
+    },
+    {
+      "id": "medicines",
+      "title": "Medicines",
+      "body": [
+        "Keep one up-to-date list of every medicine, vitamin and supplement, and bring it to every visit.",
+        "Some common painkillers (NSAIDs such as ibuprofen and naproxen) can harm kidneys. Ask before taking them.",
+        "Many medicines need lower doses when kidneys filter less. Remind any new doctor or pharmacist about your kidneys.",
+        "A checklist or phone alarm makes doses easier to remember on tired days."
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Energy and mood",
+      "body": [
+        "Tiredness is one of the most common complaints with kidney disease. Anemia, poor sleep, and the treatment itself all play a part.",
+        "Feeling low, worried or flat is common too. It's worth telling your team: depression is treatable.",
+        "Gentle activity, like a short walk, often helps energy more than rest alone. Start small.",
+        "Some days, logging one number is enough. That still counts."
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Work and travel",
+      "body": [
+        "Many people keep working on dialysis. Home therapies, especially overnight PD, can make it easier to fit treatment around a job.",
+        "In the US, you may have rights to reasonable accommodations at work. A dialysis social worker can help you understand them.",
+        "Travel is possible with planning: in-center patients can book guest treatments elsewhere, and PD supplies can often be delivered to where you're going.",
+        "Carry a printed medicine list and your care team's phone number when you travel."
+      ]
+    },
+    {
+      "id": "sleep",
+      "title": "Sleep",
+      "body": [
+        "Sleep problems are common: itching, restless legs, cramps, and cycler alarms all get in the way.",
+        "Tell your team about these. Several have treatments, and cycler settings can sometimes be adjusted.",
+        "Keeping the same wake time each day helps your body settle into a rhythm."
+      ]
+    }
+  ]
+}
