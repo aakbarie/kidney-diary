@@ -1,0 +1,3 @@
+# App project: static files, no build step.
+[build]
+  publish = "."
