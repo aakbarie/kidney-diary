@@ -1,0 +1,65 @@
+{
+  "reviewed": "Not yet clinically reviewed. Draft for prototype only.",
+  "cards": [
+    {
+      "id": "why-weight",
+      "for": ["all"],
+      "title": "Why your daily weight matters",
+      "body": [
+        "Your weight changes day to day mostly because of fluid, not fat.",
+        "A jump of 1 kg (about 2 lb) overnight usually means about 1 liter of extra fluid in your body.",
+        "Weigh at the same time each day, after you empty your bladder or finish your drain, in similar clothes."
+      ]
+    },
+    {
+      "id": "why-bp",
+      "for": ["all"],
+      "title": "Blood pressure and your kidneys",
+      "body": [
+        "High blood pressure can damage kidneys, and damaged kidneys can raise blood pressure.",
+        "Extra fluid often pushes blood pressure up.",
+        "Sit quietly for 5 minutes before you measure, with your arm supported at heart level."
+      ]
+    },
+    {
+      "id": "pd-uf",
+      "for": ["pd"],
+      "title": "What \"fluid removed\" means on PD",
+      "body": [
+        "Your cycler shows how much more fluid came out than went in. Clinics call this UF (ultrafiltration).",
+        "Lower numbers than usual for several days, together with weight going up, are worth telling your PD nurse about.",
+        "Stronger solutions (2.5% or 4.25%) pull off more fluid. Your team decides which you use."
+      ]
+    },
+    {
+      "id": "pd-cloudy",
+      "for": ["pd"],
+      "title": "Cloudy drain: call the same day",
+      "body": [
+        "Cloudy drain fluid can be the first sign of peritonitis, an infection inside the belly.",
+        "Call your PD unit right away, even if you feel fine. Save the bag if they ask you to.",
+        "Treated early, it usually clears up well."
+      ]
+    },
+    {
+      "id": "potassium",
+      "for": ["hd", "ckd", "pd"],
+      "title": "Potassium in plain words",
+      "body": [
+        "Kidneys remove extra potassium. When they can't, levels can rise and affect your heartbeat.",
+        "Foods high in potassium include bananas, oranges, potatoes, tomatoes and many salt substitutes.",
+        "Your lab results show your level. Ask your dietitian which foods matter most for you."
+      ]
+    },
+    {
+      "id": "tx-meds",
+      "for": ["tx"],
+      "title": "Anti-rejection medicines: timing matters",
+      "body": [
+        "These medicines work best at steady levels, so take them at the same times every day.",
+        "If you miss a dose or vomit after taking it, call your transplant team for advice.",
+        "Some foods and other medicines change their levels. Grapefruit is a common one."
+      ]
+    }
+  ]
+}

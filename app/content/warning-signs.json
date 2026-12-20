@@ -1,0 +1,46 @@
+{
+  "reviewed": "Not yet clinically reviewed. Draft for prototype only.",
+  "emergency": "If you think it is an emergency, call 911 or your local emergency number.",
+  "groups": [
+    {
+      "id": "all",
+      "title": "Everyone",
+      "signs": [
+        "Chest pain or pressure",
+        "Trouble breathing, or you can't lie flat because you're short of breath",
+        "Fever of 38 °C (100.4 °F) or higher",
+        "Fainting, confusion, or new weakness on one side",
+        "Weight up quickly with new swelling in your legs, hands or face"
+      ]
+    },
+    {
+      "id": "pd",
+      "title": "Peritoneal dialysis (PD)",
+      "signs": [
+        "Cloudy drain fluid",
+        "Belly pain or tenderness",
+        "Redness, pain or pus where the catheter leaves your skin",
+        "Drain fluid that won't come out, or much less than usual"
+      ]
+    },
+    {
+      "id": "hd",
+      "title": "Hemodialysis (HD)",
+      "signs": [
+        "Bleeding from your access that won't stop",
+        "You can't feel the buzz (thrill) in your fistula or graft",
+        "Redness, warmth or pus at your access or catheter"
+      ]
+    },
+    {
+      "id": "tx",
+      "title": "Kidney transplant",
+      "signs": [
+        "Much less urine than usual",
+        "Pain or tenderness over the new kidney",
+        "Missed or vomited anti-rejection medicine",
+        "Flu-like feeling or fever"
+      ]
+    }
+  ]
+}

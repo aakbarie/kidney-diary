@@ -1,0 +1,4 @@
+# Site project (repo root). The app is a separate Netlify project with base directory "app".
+[build]
+  command = "node scripts/build.mjs"
+  publish = "site"

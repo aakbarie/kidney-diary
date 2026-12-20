@@ -1,0 +1,78 @@
+# Kidney Diary
+
+A free, private daily log for kidney patients, plus a public information site.
+Built for tired people: the daily log fits the two moments a home PD patient
+already has (unhook in the morning, hook up at night) and takes about 30
+seconds. All health data stays encrypted on the patient's phone.
+
+> Working name. Prototype. Content is a draft and has not been clinically reviewed.
+
+Design proposal: https://claude.ai/artifact/3wtDmn1iNRRr364RQ4xvbs
+
+## Architecture
+
+```
+kidney-diary/
+├── content/                 single source of truth for shared text
+│   ├── warning-signs.json   when to call the clinic (app + site)
+│   └── learn.json           short plain-language cards (app + site)
+├── scripts/
+│   ├── build.mjs            builds site/ from site-src/, copies content/ into app/
+│   └── config.json          app URL used by the site
+├── site-src/                site templates (layout + pages)
+├── site/                    GENERATED public site (Netlify project 1, no JavaScript)
+└── app/                     installable patient app (Netlify project 2)
+    ├── index.html           app shell + bottom tabs
+    ├── manifest.webmanifest install to home screen
+    ├── sw.js                offline cache of the app's own files
+    ├── _headers             strict CSP: no third-party code, no outside network calls
+    ├── css/app.css          large type, 48px+ targets, light/dark, print styles
+    └── js/
+        ├── main.js          settings load, first run, hash routing
+        ├── ui.js            DOM helpers (textContent only, never innerHTML)
+        ├── db.js            IndexedDB + AES-GCM with a non-extractable device key
+        ├── fields.js        fields per treatment, morning/evening moments, units
+        ├── safety.js        plausibility checks, personal ranges, fixed warning signs
+        ├── backup.js        password-encrypted backup file (PBKDF2 -> AES-GCM)
+        └── screens/         onboarding, today, trends, summary, learn, settings
+```
+
+Data flow: the patient types a number on **Today** → `safety.js` checks it is
+plausible → `db.js` encrypts and stores it in IndexedDB → **Trends** and
+**Visit summary** read it back on the device. Nothing leaves the phone unless the
+patient prints, shares, or saves a backup file.
+
+Design rules baked into the code:
+
+- No required fields, no Submit button, no streaks. Every tap saves.
+- Weight and blood pressure never carry over from yesterday (only a faint hint).
+  Slow-changing settings (solution strength, dwell) do.
+- Fixed warning signs (cloudy PD drain, fever, chest pain, shortness of breath)
+  always show "Call your clinic now", with or without personal ranges.
+- The app never says "all good" and never contacts anyone by itself.
+
+## Run locally
+
+No dependencies and no build step for the app.
+
+```sh
+node scripts/build.mjs                       # regenerate site/ and app/content/
+cd app && python3 -m http.server 8811        # app at http://localhost:8811
+cd site && python3 -m http.server 8812       # site at http://localhost:8812
+```
+
+## Deploy (Netlify)
+
+Two Netlify projects from this repo:
+
+| Project | Base directory | Build command | Publish directory |
+| --- | --- | --- | --- |
+| App  | `app`  | none | `app` |
+| Site | (repo root) | `node scripts/build.mjs` | `site` |
+
+## Next
+
+- SQLite (WASM, OPFS) storage
+- Automatic encrypted backup to storage that cannot read it (agreed Dec 20, 2026)
+- Spanish, reminders that back off, caregiver mode
+- Clinical review of all content
