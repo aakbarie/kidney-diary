@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Kidney Diary · Plain guides and a private daily log for kidney patients</title>
     <meta name="description" content="Free, plain-language guides for kidney disease, dialysis and transplant, and a daily log app that keeps your numbers private on your phone." />
-    <meta name="theme-color" content="#1f5f8b" />
+    <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)" />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
   </head>
@@ -20,66 +21,120 @@
           <a href="/warning-signs/">Warning signs</a>
           <a href="/printables/">Printables</a>
           <a href="/the-app/">The app</a>
+          <a class="nav-cta" href="https://kidney-diary-app.netlify.app/">Open the app</a>
         </nav>
       </div>
     </header>
     <main id="content" class="wrap">
-<section class="hero">
-  <div class="hero-text">
-    <p class="eyebrow">Free for patients and families</p>
-    <h1>Kidney disease takes a lot out of you. This gives a little back.</h1>
-    <p class="lead">Plain guides for every stage, and a daily log that takes about 30 seconds and keeps your numbers on your phone, not on anyone's server.</p>
-    <p><a class="btn" href="https://kidney-diary-app.netlify.app/">Open the free app</a> <a class="btn ghost" href="/start/">Find your path</a></p>
+<section class="hero center">
+  <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Free for patients and families</p>
+  <h1>Kidney disease takes a lot out of you. This gives a little back.</h1>
+  <p class="lead">Plain guides for every stage, and a daily log that takes about 30 seconds and keeps your numbers on your phone, not on anyone's server.</p>
+  <div class="actions">
+    <a class="btn" href="https://kidney-diary-app.netlify.app/">Open the free app <span aria-hidden="true">→</span></a>
+    <a class="btn ghost" href="/start/">Find your path</a>
   </div>
-  <figure class="phone">
-    <img src="/assets/screens/today.png" width="390" height="780" alt="The app's Today screen showing boxes for weight, blood pressure and fluid removed, with a note that only the patient sees the data." />
-  </figure>
+  <div class="hero-stage">
+    <div class="flow" aria-hidden="true"></div>
+    <figure class="phone">
+      <img src="/assets/screens/today.png" width="390" height="780" alt="The app's Today screen showing boxes for weight, blood pressure and fluid removed, with a note that only the patient sees the data." />
+    </figure>
+    <p class="stage-caption">No account. No email. Works offline.</p>
+  </div>
 </section>
 
-<section>
-  <h2 class="section-title">Find your path</h2>
+<section class="section">
+  <div class="section-head reveal">
+    <p class="kicker">Start here</p>
+    <h2>Where are you today?</h2>
+    <p class="lead">Each guide covers what it is, what a typical day looks like, what to track and why, and what to ask your team.</p>
+  </div>
   <div class="paths"><a class="path-card" href="/ckd/"><strong>Kidney disease before dialysis</strong><span>Stages, eGFR, and what helps slow it down.</span></a><a class="path-card" href="/pd/"><strong>Home peritoneal dialysis (PD)</strong><span>Dialysis at home, overnight on a cycler or with daytime exchanges.</span></a><a class="path-card" href="/hd/"><strong>Hemodialysis (HD), home or in-center</strong><span>Dialysis through a machine, in a center or at home.</span></a><a class="path-card" href="/transplant/"><strong>Life with a kidney transplant</strong><span>Medicines on time, labs, and watching for rejection.</span></a><a class="path-card" href="/caregivers/"><strong>For caregivers</strong><span>For the partners, parents and children who help.</span></a></div>
 </section>
 
-<section class="band">
+<section class="section">
+  <div class="section-head center reveal">
+    <p class="kicker">The app</p>
+    <h2>Built for the days you have nothing left.</h2>
+  </div>
+
+  <div class="feature reveal">
+    <div class="feature-text">
+      <h3>Two moments, not a chore</h3>
+      <p>It hooks onto what you already do: when you unhook in the morning and when you hook up at night. No required fields, no streaks, no guilt. Skip a day and it simply waits.</p>
+    </div>
+    <div class="feature-media">
+      <div class="flow" aria-hidden="true"></div>
+      <figure class="phone"><img src="/assets/screens/today.png" width="390" height="780" alt="Today screen with large boxes for weight and blood pressure." /></figure>
+    </div>
+  </div>
+
+  <div class="feature flip reveal">
+    <div class="feature-text">
+      <h3>It speaks up when it matters</h3>
+      <p>Cloudy drain fluid, a fever, chest pain or trouble breathing always bring up one clear card with a button to call your clinic. Everything else stays quiet.</p>
+    </div>
+    <div class="feature-media">
+      <div class="flow" aria-hidden="true"></div>
+      <figure class="phone"><img src="/assets/screens/warning.png" width="390" height="780" alt="A red card saying Call your clinic now, because cloudy drain fluid can be a sign of infection." /></figure>
+    </div>
+  </div>
+
+  <div class="feature reveal">
+    <div class="feature-text">
+      <h3>Ready for clinic in one tap</h3>
+      <p>A one-page summary of the last month: averages, the days that needed attention, and the questions you wanted to ask. Print it or show it on your phone.</p>
+    </div>
+    <div class="feature-media">
+      <div class="flow" aria-hidden="true"></div>
+      <figure class="phone"><img src="/assets/screens/summary.png" width="390" height="780" alt="Visit summary with averages and ranges for each measure." /></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="dark-panel reveal">
+    <div class="flow" aria-hidden="true"></div>
+    <p class="kicker">Our promise</p>
+    <h2>Your numbers are yours.</h2>
+    <p class="lead">Nothing you type leaves your phone unless you choose to share it.</p>
+    <div class="promise">
+      <div><h3>No account</h3><p>No sign-up, no email, no password to forget.</p></div>
+      <div><h3>Encrypted on your phone</h3><p>Entries are scrambled before they are saved, so other apps can't read them.</p></div>
+      <div><h3>No ads, no trackers</h3><p>This site sets no cookies and runs no scripts.</p></div>
+    </div>
+    <div class="actions"><a class="btn ghost on-dark" href="/privacy/">Read the privacy page</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="call-band reveal">
+    <div>
+      <h2>Know when to call</h2>
+      <p>Cloudy PD drain fluid, a fever, or trouble breathing need a call to your clinic the same day.</p>
+    </div>
+    <a class="btn danger" href="/warning-signs/">See all warning signs</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head reveal">
+    <p class="kicker">Living with it</p>
+    <h2>Small things that help.</h2>
+  </div>
   <div class="grid3">
-    <div>
-      <h3>Made for tired days</h3>
-      <p>Two short moments: when you unhook in the morning and when you hook up at night. No required fields, no streaks, no guilt.</p>
-    </div>
-    <div>
-      <h3>Private by design</h3>
-      <p>No account and no email. Your entries are encrypted and stay on your phone. Your care team sees them only if you share.</p>
-    </div>
-    <div>
-      <h3>Ready for clinic</h3>
-      <p>One tap makes a one-page summary of the last month: averages, days that needed attention, and your questions.</p>
-    </div>
+    <a class="tile-link reveal" href="/living/#fluid"><span class="num">01</span><strong>Fluid</strong><span>Why weight jumps, and what helps with thirst.</span></a>
+    <a class="tile-link reveal" href="/living/#food"><span class="num">02</span><strong>Food</strong><span>Salt, potassium, phosphorus and protein in plain words.</span></a>
+    <a class="tile-link reveal" href="/living/#energy"><span class="num">03</span><strong>Energy and mood</strong><span>Tiredness is real. Some things help.</span></a>
   </div>
+  <p class="actions"><a class="btn ghost" href="/living/">All topics</a> <a class="btn ghost" href="/printables/">Prefer paper? Printables</a></p>
 </section>
 
-<section class="card warn split">
-  <div>
-    <h2>Know when to call</h2>
-    <p>Cloudy PD drain fluid, a fever, or trouble breathing need a call to your clinic the same day.</p>
-  </div>
-  <p><a class="btn danger" href="/warning-signs/">See all warning signs</a></p>
-</section>
-
-<section>
-  <h2 class="section-title">Living with it</h2>
-  <div class="grid3 tiles">
-    <a class="tile-link" href="/living/#fluid"><strong>Fluid</strong><span>Why weight jumps, and what helps with thirst.</span></a>
-    <a class="tile-link" href="/living/#food"><strong>Food</strong><span>Salt, potassium, phosphorus and protein in plain words.</span></a>
-    <a class="tile-link" href="/living/#energy"><strong>Energy and mood</strong><span>Tiredness is real. Some things help.</span></a>
-  </div>
-  <p><a href="/living/">All topics</a></p>
-</section>
-
-<section class="card">
-  <h2>Prefer paper?</h2>
-  <p>Print a blank PD flowsheet, a daily log, or a list of questions for your next visit.</p>
-  <p><a href="/printables/">Go to printables</a></p>
+<section class="closing center reveal">
+  <div class="flow" aria-hidden="true"></div>
+  <h2>Thirty seconds a day.<br />Nothing more.</h2>
+  <p class="lead">Free, private, and made for people living with kidney disease.</p>
+  <div class="actions"><a class="btn" href="https://kidney-diary-app.netlify.app/">Open the free app <span aria-hidden="true">→</span></a></div>
 </section>
 
     </main>
@@ -100,6 +155,7 @@
           <a href="/privacy/">Privacy</a>
         </nav>
         <p class="disclaimer">This site gives general information, not medical advice. Always follow your own care team. All content is a draft and has not yet been clinically reviewed. If you think it is an emergency, call 911.</p>
+        <p class="big-word" aria-hidden="true">Kidney Diary</p>
       </div>
     </footer>
   </body>

@@ -67,7 +67,7 @@ nav: /start/
     <section>
       <h2>What to track, and why</h2>
       <dl class="track">${p.track.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-      <p><a class="btn" href="{{APP_URL}}">Track these in the free app</a> <a class="btn ghost" href="/printables/">Prefer paper? Print a log</a></p>
+      <p class="actions"><a class="btn" href="{{APP_URL}}">Track these in the free app</a> <a class="btn ghost" href="/printables/">Prefer paper? Print a log</a></p>
     </section>
     <section class="card ask">
       <h2>Questions to ask your team</h2>
