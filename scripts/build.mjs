@@ -52,7 +52,7 @@ function pathPage(p) {
   const groups = signs.groups.filter((g) => g.id === 'all' || g.id === p.signs);
   const others = paths.filter((o) => o.slug !== p.slug);
   return `<!--
-title: ${p.title} · Kidney Diary
+title: ${p.title} · One Kidney Day
 description: ${p.short}
 nav: /start/
 -->

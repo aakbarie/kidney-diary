@@ -1,4 +1,4 @@
-# Kidney Diary
+# One Kidney Day
 
 A free, private daily log for kidney patients, plus a public information site.
 Built for tired people: the daily log fits the two moments a home PD patient
@@ -72,6 +72,21 @@ Akbar ──GET /stats?key=…──► function netlify/functions/stats.mts ─
 - The diary app (app/) is a separate Netlify project and is never counted.
 - Writes are append-only (one key per view), so there is no read-modify-write race.
 - Stats page: add `&days=7|30|90|365`.
+
+## Rename to One Kidney Day (branch rename-one-kidney-day)
+
+Planned addresses: site at https://onekidneyday.com, app at https://app.onekidneyday.com.
+
+- Visible name is One Kidney Day everywhere. Internal names stay as they were so nothing breaks:
+  IndexedDB database `kidney-diary`, backup format id `kidney-diary-backup` (both old and new ids are accepted on restore).
+- Browsers keep each address's data separate, so app entries do NOT move with the address.
+  `app/js/move.js` shows a "This app has moved" card at the old address (kidney-diary-app.netlify.app)
+  with a backup button; the new app's first screen has "I have a backup file".
+- Deploy order once the domain is bought:
+  1. Site project: add onekidneyday.com (and www) as the primary domain. The old netlify.app address then redirects, which is fine for the site. Stats and STATS_KEY stay with this project.
+  2. Create a NEW Netlify project for the app and give it app.onekidneyday.com. Do not put the new domain on the old app project: Netlify would redirect the old address to the new one and strand people's entries before they can back up.
+  3. Deploy this branch's app/ to both app projects (the old one then shows the move card).
+  4. Deploy the site, then verify the move on a real phone.
 
 ## Run locally
 

@@ -1,4 +1,4 @@
-/* Kidney Diary companion site
+/* One Kidney Day companion site
    Direction: quiet confidence. Huge, tightly set type; lots of white space;
    pill controls; one signature motif, a slowly breathing gradient "flow"
    that stands for filtration. Calm for tired eyes: high contrast, large body
@@ -256,7 +256,7 @@ p { margin: 0 0 1em; }
 .foot-grid nav a:hover { color: var(--ink); text-decoration: underline; }
 .brand-foot { font-weight: 600; color: var(--ink); margin: 0 0 4px; font-size: 1.05rem; }
 .disclaimer { grid-column: 1 / -1; font-size: 0.85rem; max-width: 60rem; }
-.big-word { grid-column: 1 / -1; font-size: clamp(3rem, 13vw, 11rem); font-weight: 600; letter-spacing: -0.055em; line-height: .9; margin: 16px 0 0; user-select: none; background: linear-gradient(90deg, var(--flow-1), var(--flow-2), var(--flow-3), var(--flow-4), var(--flow-5)); -webkit-background-clip: text; background-clip: text; color: transparent; opacity: .22; }
+.big-word { grid-column: 1 / -1; font-size: clamp(2.4rem, 10vw, 8.6rem); font-weight: 600; letter-spacing: -0.055em; line-height: .9; margin: 16px 0 0; user-select: none; background: linear-gradient(90deg, var(--flow-1), var(--flow-2), var(--flow-3), var(--flow-4), var(--flow-5)); -webkit-background-clip: text; background-clip: text; color: transparent; opacity: .22; }
 @media (max-width: 640px) { .foot-grid { grid-template-columns: 1fr; } }
 
 @media print {

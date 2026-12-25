@@ -1,6 +1,6 @@
 {
-  "name": "Kidney Diary",
-  "short_name": "Kidney Diary",
+  "name": "One Kidney Day",
+  "short_name": "Kidney Day",
   "description": "Private daily tracking for kidney patients. Your data stays on your phone.",
   "start_url": "./#today",
   "scope": "./",
