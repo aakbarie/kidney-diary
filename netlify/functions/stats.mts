@@ -58,7 +58,7 @@ export default async (req: Request) => {
   const outside = rows.filter((r) => r.from !== "internal");
 
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex"><title>Kidney Diary · Visits</title>
+<meta name="robots" content="noindex"><title>One Kidney Day · Visits</title>
 <style>
 :root{color-scheme:light dark;--bg:#fbfaf8;--ink:#111214;--q:#5f6368;--line:#e6e3dd;--bar:#4f8df7}
 @media(prefers-color-scheme:dark){:root{--bg:#0e0f11;--ink:#f2f2f0;--q:#a8adb3;--line:#2b2e33;--bar:#8ab4f8}}
@@ -73,7 +73,7 @@ table{width:100%;border-collapse:collapse}td{padding:6px 0;border-bottom:1px sol
 td.n{text-align:right;padding:0 10px;font-variant-numeric:tabular-nums;width:3rem}td.bar{width:30%}td.bar span{display:block;height:8px;border-radius:4px;background:var(--bar)}
 nav a{color:inherit;margin-right:14px}
 </style></head><body><main>
-<p class="q">Kidney Diary companion site</p><h1>Visits, last ${days} days</h1>
+<p class="q">One Kidney Day companion site</p><h1>Visits, last ${days} days</h1>
 <nav class="q">Show: ${[7, 30, 90, 365].map((d) => `<a href="?key=${encodeURIComponent(want)}&days=${d}">${d} days</a>`).join("")}</nav>
 <div class="big"><div><b>${today}</b><span class="q">today (UTC)</span></div><div><b>${week}</b><span class="q">last 7 days</span></div><div><b>${rows.length}</b><span class="q">last ${days} days</span></div></div>
 <div class="chart" role="img" aria-label="Page views per day">${series.map(([d, v]) => `<span title="${d}: ${v}" style="height:${Math.round((v / peak) * 100)}%"></span>`).join("")}</div>

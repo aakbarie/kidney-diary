@@ -1,7 +1,7 @@
 // Offline support: cache the app shell and content, serve cache first.
 // The service worker only ever fetches the app's own files.
 
-const VERSION = 'kd-v1';
+const VERSION = 'kd-v2'; // cache name only; bump when files change
 const SHELL = [
   './',
   'index.html',
@@ -13,6 +13,7 @@ const SHELL = [
   'js/fields.js',
   'js/safety.js',
   'js/backup.js',
+  'js/move.js',
   'js/screens/onboarding.js',
   'js/screens/today.js',
   'js/screens/trends.js',

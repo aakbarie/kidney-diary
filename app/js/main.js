@@ -8,6 +8,7 @@ import { renderTrends } from './screens/trends.js';
 import { renderSummary } from './screens/summary.js';
 import { renderLearn } from './screens/learn.js';
 import { renderSettings } from './screens/settings.js';
+import { movedCard, isOldAddress } from './move.js';
 
 const ROUTES = {
   today: ['Today', renderToday],
@@ -34,6 +35,7 @@ async function render() {
   main.scrollTop = 0;
   window.scrollTo(0, 0);
   await ROUTES[name][1](main, ctx);
+  if (isOldAddress()) main.prepend(movedCard(ctx, { compact: name !== 'settings' }));
 }
 
 async function start() {

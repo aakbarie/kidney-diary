@@ -1,8 +1,8 @@
 {
-  "name": "kidney-diary",
+  "name": "one-kidney-day",
   "private": true,
   "type": "module",
-  "description": "Kidney Diary companion site and app. The site build has no dependencies; @netlify/blobs is only for the anonymous visit counter.",
+  "description": "One Kidney Day companion site and app. The site build has no dependencies; @netlify/blobs is only for the anonymous visit counter.",
   "dependencies": {
     "@netlify/blobs": "^11.1.15"
   }

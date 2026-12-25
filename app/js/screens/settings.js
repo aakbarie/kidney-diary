@@ -75,9 +75,9 @@ export async function renderSettings(root, ctx) {
       h('button', { class: 'btn', onclick: async () => {
         if (pw.value.length < 8) return toast('Use a backup password of at least 8 characters.');
         const blob = await makeBackup(pw.value);
-        const name = `kidney-diary-backup-${todayKey()}.json`;
+        const name = `one-kidney-day-backup-${todayKey()}.json`;
         const file = new File([blob], name, { type: 'application/json' });
-        if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: 'Kidney Diary backup' }); } catch { /* cancelled */ } }
+        if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: 'One Kidney Day backup' }); } catch { /* cancelled */ } }
         else { const a = h('a', { href: URL.createObjectURL(blob), download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
         await save({ lastBackup: new Date().toISOString() });
       } }, 'Make a backup file'),

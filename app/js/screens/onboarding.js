@@ -3,6 +3,7 @@
 import { h, mount } from '../ui.js';
 import { TREATMENTS } from '../fields.js';
 import { requestPersistence } from '../db.js';
+import { restoreBackup } from '../backup.js';
 
 export function isStandalone() {
   return matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
@@ -16,28 +17,31 @@ export function renderOnboarding(root, onDone) {
   const draft = { treatment: null, units: 'kg', temp: 'C', diabetic: false, meds: [], ranges: {} };
   let step = isStandalone() ? 1 : 0;
 
+  const RESTORE = 5;
   const next = () => { step++; draw(); };
 
   function draw() {
     const steps = [
       // 0. Install first: on iPhone the home-screen app and Safari keep separate data.
       () => [
-        h('h1', null, 'Kidney Diary'),
+        h('h1', null, 'One Kidney Day'),
         h('p', { class: 'lead' }, 'Your daily numbers, kept private on your phone.'),
         h('div', { class: 'card' },
           h('h2', null, 'First, add it to your home screen'),
           isIOS()
-            ? h('ol', null, h('li', null, 'Tap the Share button at the bottom of Safari.'), h('li', null, 'Tap “Add to Home Screen”.'), h('li', null, 'Open Kidney Diary from your home screen.'))
-            : h('ol', null, h('li', null, 'Tap the menu (⋮) in your browser.'), h('li', null, 'Tap “Install app” or “Add to Home screen”.'), h('li', null, 'Open Kidney Diary from your home screen.')),
+            ? h('ol', null, h('li', null, 'Tap the Share button at the bottom of Safari.'), h('li', null, 'Tap “Add to Home Screen”.'), h('li', null, 'Open One Kidney Day from your home screen.'))
+            : h('ol', null, h('li', null, 'Tap the menu (⋮) in your browser.'), h('li', null, 'Tap “Install app” or “Add to Home screen”.'), h('li', null, 'Open One Kidney Day from your home screen.')),
           h('p', { class: 'quiet' }, isIOS() ? 'On iPhone, the home-screen app keeps its own data, separate from Safari. Installing first keeps everything in one place.' : 'Installing keeps your data in one place and lets the app open without a connection.')
         ),
-        h('button', { class: 'btn ghost', onclick: next }, 'Continue in the browser for now')
+        h('button', { class: 'btn ghost', onclick: next }, 'Continue in the browser for now'),
+        h('button', { class: 'btn ghost', onclick: () => { step = RESTORE; draw(); } }, 'I have a backup file')
       ],
       // 1. Treatment
       () => [
         h('h1', null, 'What treatment are you on?'),
         h('p', { class: 'quiet' }, 'This decides which numbers the app asks for. You can change it any time.'),
-        h('div', { class: 'stack' }, Object.entries(TREATMENTS).map(([k, t]) => h('button', { class: 'btn big option', onclick: () => { draft.treatment = k; next(); } }, t.label)))
+        h('div', { class: 'stack' }, Object.entries(TREATMENTS).map(([k, t]) => h('button', { class: 'btn big option', onclick: () => { draft.treatment = k; next(); } }, t.label))),
+        h('button', { class: 'btn ghost', onclick: () => { step = RESTORE; draw(); } }, 'I have a backup file')
       ],
       // 2. Units
       () => [
@@ -74,6 +78,23 @@ export function renderOnboarding(root, onDone) {
           phone,
           h('button', { class: 'btn big', onclick: async () => { draft.clinicPhone = phone.value.trim(); await finish(); } }, 'Start'),
           h('button', { class: 'btn ghost', onclick: finish }, 'Skip for now')
+        ];
+      },
+      // 5. Restore from a backup file (moving phones, or from the old Kidney Diary address)
+      () => {
+        const fileIn = h('input', { type: 'file', accept: '.json,application/json', 'aria-label': 'Backup file' });
+        const pw = h('input', { type: 'password', placeholder: 'Backup password', 'aria-label': 'Backup password', autocomplete: 'current-password' });
+        const msg = h('p', { class: 'quiet', 'aria-live': 'polite' });
+        return [
+          h('h1', null, 'Bring your entries back'),
+          h('p', { class: 'quiet' }, 'Choose the backup file you made, including one from Kidney Diary, and type its password.'),
+          fileIn, pw, msg,
+          h('button', { class: 'btn big', onclick: async () => {
+            if (!fileIn.files[0]) { msg.textContent = 'Choose your backup file first.'; return; }
+            try { await restoreBackup(fileIn.files[0], pw.value); await requestPersistence(); location.hash = 'today'; location.reload(); }
+            catch (err) { msg.textContent = err.message; }
+          } }, 'Restore'),
+          h('button', { class: 'btn ghost', onclick: () => { step = 1; draw(); } }, 'Start fresh instead')
         ];
       },
     ];

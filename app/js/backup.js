@@ -25,6 +25,8 @@ async function deriveKey(password, salt) {
 const b64 = (u8) => btoa(String.fromCharCode(...u8));
 const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
+const BACKUP_FORMATS = ['kidney-diary-backup', 'one-kidney-day-backup'];
+
 export async function makeBackup(password) {
   const payload = { version: 1, createdAt: new Date().toISOString(), settings: await getSettings(), entries: await allEntries() };
   const salt = crypto.getRandomValues(new Uint8Array(16));
@@ -44,7 +46,9 @@ function b64chunked(u8) {
 
 export async function restoreBackup(file, password) {
   const parsed = JSON.parse(await file.text());
-  if (parsed.format !== 'kidney-diary-backup') throw new Error('This is not a Kidney Diary backup file.');
+  // 'kidney-diary-backup' is the original internal id and is still what we write, so files
+  // made by any version open in any version. The new id is accepted for the future.
+  if (!BACKUP_FORMATS.includes(parsed.format)) throw new Error('This is not a One Kidney Day (or Kidney Diary) backup file.');
   const key = await deriveKey(password, unb64(parsed.salt));
   let plain;
   try {
