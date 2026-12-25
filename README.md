@@ -51,6 +51,28 @@ Design rules baked into the code:
   always show "Call your clinic now", with or without personal ranges.
 - The app never says "all good" and never contacts anyone by itself.
 
+## Visit counter (site only)
+
+```
+Visitor's browser ──GET /pd/──► Netlify edge
+                                  │
+                                  ├─ edge function  netlify/edge-functions/count.ts
+                                  │    only: GET, HTML page paths ("/" or "/slug/"), production,
+                                  │    not bots, not prefetch
+                                  │    writes one empty blob, key = day/page/from-site/country/random
+                                  │    (no cookie, no IP, no user agent, no full referrer)
+                                  │    returns nothing, so the static page + CSP headers are unchanged
+                                  ▼
+                                static page (site/)            Netlify Blobs store "visits"
+                                                                        ▲
+Akbar ──GET /stats?key=…──► function netlify/functions/stats.mts ───────┘ lists keys, tallies
+                            (STATS_KEY env var; 404 without it)   days, pages, referrers, countries
+```
+
+- The diary app (app/) is a separate Netlify project and is never counted.
+- Writes are append-only (one key per view), so there is no read-modify-write race.
+- Stats page: add `&days=7|30|90|365`.
+
 ## Run locally
 
 No dependencies and no build step for the app.
