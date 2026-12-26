@@ -275,3 +275,30 @@ p { margin: 0 0 1em; }
   .hero-stage, .dark-panel { background: #050506; outline: 1px solid var(--line); }
   .closing .flow::before { opacity: .3; }
 }
+
+/* ---------- Insurance ---------- */
+.section-title { margin-top: 2.2em; scroll-margin-top: 96px; }
+.call-band.calm { background: var(--accent-soft); }
+.call-band.calm h2 { color: var(--ink); }
+.sources a { color: inherit; }
+.tel { display: inline-flex; align-items: center; min-height: 48px; font-size: 1.3rem; font-weight: 600; }
+.steps { list-style: none; margin: 28px 0 20px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.steps li { border-top: 4px solid var(--accent); padding-top: 16px; }
+.steps .when { font-weight: 600; color: var(--accent); }
+.steps h3 { margin-top: 4px; }
+.steps p { color: var(--ink-2); font-size: 0.95rem; margin: 0; }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr; gap: 0; } .steps li { border-top: 0; border-left: 4px solid var(--accent); padding: 0 0 28px 20px; } }
+.situation { scroll-margin-top: 96px; }
+.situation summary { cursor: pointer; list-style: none; position: relative; padding-right: 48px; min-height: 48px; }
+.situation summary::-webkit-details-marker { display: none; }
+.situation summary::after { content: "+"; position: absolute; right: 0; top: 0; font-size: 1.8rem; line-height: 1.2; color: var(--quiet); }
+.situation[open] summary::after { content: "\2212"; }
+.situation summary strong { display: block; font-size: 1.25rem; }
+.situation summary span { color: var(--quiet); }
+.situation summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 6px; border-radius: 6px; }
+.situation[open] summary { margin-bottom: 20px; }
+.situation .checks { margin-bottom: 20px; }
+@media (min-width: 700px) { .grid2.pairs { grid-template-columns: 1fr 1fr; } }
+.grid2 + .sources, .actions + .note { margin-top: 20px; }
+.log.fill { table-layout: fixed; margin-bottom: 20px; }
+.sheet .checks { margin-bottom: 20px; }
