@@ -300,5 +300,6 @@ p { margin: 0 0 1em; }
 .situation .checks { margin-bottom: 20px; }
 @media (min-width: 700px) { .grid2.pairs { grid-template-columns: 1fr 1fr; } }
 .grid2 + .sources, .actions + .note { margin-top: 20px; }
-.log.fill { table-layout: fixed; margin-bottom: 20px; }
-.sheet .checks { margin-bottom: 20px; }
+.log.fill { table-layout: fixed; }
+#insurance h3 { margin-top: 14px; }
+@media print { #insurance .checks li { margin: 6px 0; } }
