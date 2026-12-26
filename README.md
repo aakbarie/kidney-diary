@@ -15,7 +15,8 @@ Design proposal: https://claude.ai/artifact/3wtDmn1iNRRr364RQ4xvbs
 kidney-diary/
 ├── content/                 single source of truth for shared text
 │   ├── warning-signs.json   when to call the clinic (app + site)
-│   └── learn.json           short plain-language cards (app + site)
+│   ├── learn.json           short plain-language cards (app + site)
+│   └── insurance.json       insurance guide: facts, yearly costs, sources (site only)
 ├── scripts/
 │   ├── build.mjs            builds site/ from site-src/, copies content/ into app/
 │   └── config.json          app URL used by the site
@@ -50,6 +51,15 @@ Design rules baked into the code:
 - Fixed warning signs (cloudy PD drain, fever, chest pain, shortness of breath)
   always show "Call your clinic now", with or without personal ranges.
 - The app never says "all good" and never contacts anyone by itself.
+
+## Insurance guide (site only)
+
+`content/insurance.json` → `scripts/build.mjs` → `/insurance/` and `/insurance-california/`.
+Every block lists its sources, and the build fails on an unknown source id.
+
+Update it each year when CMS announces costs (October or November): check each source,
+then change `costs`, `costYear`, `checked` and `reviewed`. The build warns when `costYear` is past.
+Known 2027 dates: Medi-Cal's savings limit changes July 1, 2027.
 
 ## Visit counter (site only)
 
