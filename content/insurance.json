@@ -1,56 +1,213 @@
 {
-  "checked": "December 26, 2026",
+  "checked": "December 28, 2026",
   "costYear": 2027,
-  "reviewed": "Draft. Facts were checked against the sources linked on this page on December 26, 2026, but the page has not yet been reviewed by an insurance counselor or social worker. Rules and prices change, so confirm before you decide.",
+  "reviewed": "Draft. Facts were checked on December 28, 2026 against the sources linked on this page, including current CMS and California DHCS guidance. The page has not yet been reviewed by an insurance counselor or social worker. Rules and prices change, so confirm before you decide.",
   "sources": {
-    "medicare-esrd": ["Medicare.gov: End-stage renal disease", "https://www.medicare.gov/basics/end-stage-renal-disease"],
-    "medicare-booklet": ["Medicare booklet: Kidney dialysis and transplant (PDF)", "https://www.medicare.gov/publications/10128-medicare-coverage-esrd.pdf"],
-    "cms-esrd": ["CMS: Who pays first with kidney failure", "https://www.cms.gov/medicare/coordination-benefits-recovery/overview/end-stage-renal-disease-esrd"],
-    "ssa-coord": ["Social Security manual: the 30 months and Part B", "https://secure.ssa.gov/POMS.NSF/LNX/0600801247"],
-    "ssa-credits": ["Social Security manual: work needed for kidney failure Medicare", "https://secure.ssa.gov/poms.nsf/lnx/0600801201"],
-    "mi-30": ["Medicare Interactive: 30-month fact sheet (PDF)", "https://www.medicareinteractive.org/wp-content/uploads/30-month-coordination-period-factsheet.pdf"],
-    "costs-2027": ["CMS: 2027 Medicare premiums and deductibles", "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"],
-    "ncoa-2027": ["National Council on Aging: 2027 out-of-pocket costs", "https://www.ncoa.org/article/what-youll-pay-in-out-of-pocket-medicare-costs-in-2027/"],
-    "partbid": ["CMS: Part B immunosuppressive drug benefit", "https://www.cms.gov/partbid-provider"],
-    "kff-medigap": ["KFF: Medigap rules by state", "https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/"],
-    "marketplace": ["CMS: Moving from Marketplace to Medicare (PDF)", "https://www.cms.gov/files/document/medicare-and-marketplace.pdf"],
-    "marketplace-faq": ["CMS: Medicare and Marketplace questions, 2014 (PDF)", "https://www.cms.gov/Medicare/Eligibility-and-Enrollment/Medicare-and-the-Marketplace/Downloads/Medicare-Marketplace_Master_FAQ_8-28-14_v2.pdf"],
-    "ship": ["ACL: State Health Insurance Assistance Program", "https://acl.gov/programs/connecting-people-services/state-health-insurance-assistance-program-ship"],
-    "dhcs-changes": ["DHCS: Medi-Cal changes", "https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/"],
-    "dhcs-assets": ["DHCS: Asset limit questions", "https://www.dhcs.ca.gov/medi-cal/help/asset-limit-frequently-asked-questions/"],
-    "dhcs-rides-letter": ["DHCS: Letter to Medi-Cal plans on rides, APL 26-021", "https://www.dhcs.ca.gov/file/apl26-021-pdf/"],
-    "dhcs-rides": ["DHCS: Medi-Cal transportation", "https://www.dhcs.ca.gov/services/medi-cal/Pages/Transportation.aspx"],
-    "hicap": ["California Department of Aging: HICAP", "https://www.aging.ca.gov/HICAP"]
+    "medicare-esrd": [
+      "Medicare.gov: End-stage renal disease",
+      "https://www.medicare.gov/basics/end-stage-renal-disease"
+    ],
+    "medicare-booklet": [
+      "Medicare booklet: Kidney dialysis and transplant (PDF)",
+      "https://www.medicare.gov/publications/10128-medicare-coverage-esrd.pdf"
+    ],
+    "cms-esrd": [
+      "CMS: Who pays first with kidney failure",
+      "https://www.cms.gov/medicare/coordination-benefits-recovery/overview/end-stage-renal-disease-esrd"
+    ],
+    "ssa-coord": [
+      "Social Security manual: the 30 months and Part B",
+      "https://secure.ssa.gov/POMS.NSF/LNX/0600801247"
+    ],
+    "ssa-credits": [
+      "Social Security manual: work needed for kidney failure Medicare",
+      "https://secure.ssa.gov/poms.nsf/lnx/0600801201"
+    ],
+    "mi-30": [
+      "Medicare Interactive: 30-month fact sheet (PDF)",
+      "https://www.medicareinteractive.org/wp-content/uploads/30-month-coordination-period-factsheet.pdf"
+    ],
+    "costs-2027": [
+      "CMS: 2027 Medicare premiums and deductibles",
+      "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
+    ],
+    "partbid": [
+      "CMS: Part B immunosuppressive drug benefit",
+      "https://www.cms.gov/partbid-provider"
+    ],
+    "kff-medigap": [
+      "KFF: Medigap rules by state",
+      "https://www.kff.org/medicare/medigap-guaranteed-issue-requirements-an-overview-of-federal-and-state-rules/"
+    ],
+    "marketplace": [
+      "CMS: Moving from Marketplace to Medicare (PDF)",
+      "https://www.cms.gov/files/document/medicare-and-marketplace.pdf"
+    ],
+    "marketplace-faq": [
+      "CMS: Medicare and Marketplace questions, 2014 (PDF)",
+      "https://www.cms.gov/Medicare/Eligibility-and-Enrollment/Medicare-and-the-Marketplace/Downloads/Medicare-Marketplace_Master_FAQ_8-28-14_v2.pdf"
+    ],
+    "ship": [
+      "ACL: State Health Insurance Assistance Program",
+      "https://acl.gov/programs/connecting-people-services/state-health-insurance-assistance-program-ship"
+    ],
+    "dhcs-changes": [
+      "DHCS: Medi-Cal changes",
+      "https://www.dhcs.ca.gov/medi-cal/updates/medi-cal-changes/"
+    ],
+    "dhcs-assets": [
+      "DHCS: Asset limit questions",
+      "https://www.dhcs.ca.gov/medi-cal/help/asset-limit-frequently-asked-questions/"
+    ],
+    "dhcs-rides-letter": [
+      "DHCS: Letter to Medi-Cal plans on rides, APL 26-021",
+      "https://www.dhcs.ca.gov/file/apl26-021-pdf/"
+    ],
+    "dhcs-rides": [
+      "DHCS: Medi-Cal transportation",
+      "https://www.dhcs.ca.gov/services/medi-cal/Pages/Transportation.aspx"
+    ],
+    "hicap": [
+      "California Department of Aging: HICAP",
+      "https://www.aging.ca.gov/HICAP"
+    ],
+    "partd-2027": [
+      "Medicare.gov: 2027 drug coverage costs",
+      "https://www.medicare.gov/health-drug-plans/part-d/basics/costs"
+    ],
+    "kff-ma": [
+      "KFF: Medicare Advantage limits in 2027",
+      "https://www.kff.org/medicare/medicare-advantage-2027-spotlight-a-first-look-at-plan-premiums-benefits-and-out-of-pocket-limits/"
+    ],
+    "dhcs-workrules": [
+      "DHCS: County letter on work rules, ACWDL 26-29 (PDF)",
+      "https://www.dhcs.ca.gov/wp-content/uploads/2026/12/ACWDL-2026-29.pdf"
+    ],
+    "dhcs-budget": [
+      "DHCS: 2026-27 budget highlights (PDF)",
+      "https://www.dhcs.ca.gov/wp-content/uploads/2026/07/DHCS-FY-2026-27-Budget-Act-Highlights.pdf"
+    ],
+    "dhcs-billing": [
+      "DHCS: The facts on balance billing (PDF)",
+      "https://www.dhcs.ca.gov/wp-content/uploads/2025/10/Balance-Billing-Fact-Sheet-3-9-23.pdf"
+    ],
+    "dhcs-msp": [
+      "DHCS: Medicare Savings Programs in California",
+      "https://www.dhcs.ca.gov/individuals/medicare-savings-programs-in-california/"
+    ],
+    "dhcs-rides-faq": [
+      "DHCS: Transportation questions",
+      "https://www.dhcs.ca.gov/services/medi-cal/Pages/Transportation_General_FAQ.aspx"
+    ],
+    "ca-medigap-law": [
+      "California Insurance Code 10192.11",
+      "https://california.public.law/codes/ca_ins_code_section_10192.11"
+    ],
+    "ssa-payer": [
+      "Social Security manual: Medicare as second payer",
+      "https://secure.ssa.gov/poms.nsf/lnx/0600620177"
+    ],
+    "dol-cobra": [
+      "US Labor Department: COBRA questions",
+      "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers"
+    ],
+    "scotus-dialysis": [
+      "US Supreme Court: Marietta v. DaVita, 2022 (PDF)",
+      "https://www.supremecourt.gov/opinions/21pdf/20-1641_3314.pdf"
+    ],
+    "akf": [
+      "American Kidney Fund: 2026 premium help handbook (PDF)",
+      "https://www.kidneyfund.org/sites/default/files/media/documents/AKF-HIPP-Patient-Handbook-1-6-2026.pdf"
+    ],
+    "court-akf": [
+      "US Court of Appeals: Doe v. Bonta, 2026 (PDF)",
+      "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/04/07/24-3700.pdf"
+    ],
+    "ssa-disability": [
+      "Social Security: Kidney conditions and disability",
+      "https://www.ssa.gov/disability/professionals/bluebook/6.00-Genitourinary-Adult.htm"
+    ],
+    "medicare-ma": [
+      "Medicare booklet: Medicare Advantage plans (PDF)",
+      "https://www.medicare.gov/publications/12026-understanding-medicare-advantage-plans.pdf"
+    ],
+    "dci": [
+      "Dialysis Clinic, Inc.: Financial resources",
+      "https://www.dciinc.org/financial-concerns"
+    ]
   },
   "short": [
-    ["You can get Medicare at any age.", "Kidney failure that needs regular dialysis or a transplant can qualify you, even in your 20s. You, your spouse or a parent you depend on needs enough work history."],
-    ["It doesn't start by itself.", "Your clinic sends a medical form, but you have to apply with Social Security."],
-    ["A job plan usually stays first for 30 months.", "Medicare can be your second insurance during that time, then it becomes first."],
-    ["Medicare leaves you a share to pay.", "You owe 20% of the approved cost of dialysis, with no yearly limit. Plan early for what will cover it."]
+    [
+      "You can get Medicare at any age.",
+      "Kidney failure that needs regular dialysis or a transplant can qualify you, even in your 20s. You, your spouse or a parent you depend on needs enough work history."
+    ],
+    [
+      "It doesn't start by itself.",
+      "Your clinic sends a medical form, but you have to apply with Social Security."
+    ],
+    [
+      "A job plan usually stays first for 30 months.",
+      "Medicare can be your second insurance during that time, then it becomes first."
+    ],
+    [
+      "Medicare leaves you a share to pay.",
+      "You owe 20% of the approved cost of dialysis, with no yearly limit. Plan early for what will cover it."
+    ]
   ],
   "timeline": [
-    ["Month 1", "Dialysis starts", "Ask your social worker about Medicare now. If you begin training for home dialysis in the first three months, Medicare can start this month."],
-    ["Month 4", "Medicare can start", "This is the usual start for dialysis in a center: the first day of the fourth month. The 30 months begin now, even if you haven't signed up."],
-    ["Months 4 to 33", "Job plan pays first", "If you have a plan through a job, a union, COBRA or retirement, it pays first. Medicare pays second if you have it."],
-    ["Month 34", "Medicare pays first", "Have Part A and Part B in place before this month. If Medicare started in month 1, this happens in month 31."]
+    [
+      "Month 1",
+      "Dialysis starts",
+      "Ask your social worker about Medicare now. If you begin training for home dialysis in the first three months, Medicare can start this month."
+    ],
+    [
+      "Month 4",
+      "Medicare can start",
+      "This is the usual start for dialysis in a center: the first day of the fourth month. The 30 months begin now, even if you haven't signed up."
+    ],
+    [
+      "Months 4 to 33",
+      "Job plan pays first",
+      "If you have a plan through a job, a union, COBRA or retirement, it pays first. Medicare pays second if you have it."
+    ],
+    [
+      "Month 34",
+      "Medicare pays first",
+      "Have Part A and Part B in place before this month. If Medicare started in month 1, this happens in month 31."
+    ]
   ],
-  "timelineSources": ["medicare-esrd", "cms-esrd", "mi-30"],
+  "timelineSources": [
+    "medicare-esrd",
+    "cms-esrd",
+    "mi-30"
+  ],
   "situations": [
     {
       "id": "job-plan",
       "title": "I have insurance through a job",
       "short": "Yours or a family member's, including COBRA.",
       "body": [
-        "Your job plan pays first for 30 months. The size of the employer doesn't matter. The plan can't drop you or charge you more because of kidney failure.",
-        "You can take Medicare now as second insurance, which can help with deductibles and copays, or wait. What matters most is how you wait."
+        "Your job plan pays first for 30 months. The size of the employer doesn't matter. The plan can't drop you or charge you more because of kidney failure. But it can cover dialysis poorly, as long as the limits are the same for everyone on the plan.",
+        "You can take Medicare now as second insurance, which can help with deductibles and copays, or wait. What matters most is how you wait.",
+        "If you already had Medicare because of age or a disability, different rules can apply. Ask Social Security or a free counselor which plan pays first."
       ],
       "do": [
+        "Ask your plan: \"Is my dialysis center in network, and are there any limits on dialysis coverage?\" The answer can decide whether you want Medicare now.",
         "Take Part A and Part B together, or wait on both. Taking Part A alone can mean you have to wait for a set time of year to add Part B, with a gap and a penalty.",
         "If a transplant is likely, make sure you have Part A by the transplant date. Without it, Part B won't cover your anti-rejection medicines later.",
-        "If you have COBRA, ask the plan before you sign up for Medicare. Joining Medicare can end COBRA.",
-        "Put the end of your 30 months on a calendar and have both parts in place before then."
+        "Leaving your job? You have 60 days to choose COBRA. It usually lasts up to 18 months, or up to 29 if Social Security finds you disabled in time. If you have COBRA, ask the plan before you sign up for Medicare, because joining Medicare can end it.",
+        "Put the end of your 30 months on a calendar and have both parts in place before then.",
+        "Don't drop any insurance until you've talked it through with a social worker or free counselor."
       ],
-      "sources": ["cms-esrd", "ssa-coord", "mi-30", "medicare-booklet"]
+      "sources": [
+        "cms-esrd",
+        "ssa-coord",
+        "mi-30",
+        "medicare-booklet",
+        "ssa-payer",
+        "dol-cobra",
+        "scotus-dialysis"
+      ]
     },
     {
       "id": "marketplace",
@@ -66,7 +223,11 @@
         "If you take Medicare, set the Marketplace plan to end the day before Medicare starts. Family members on the plan may need to re-enroll.",
         "Think it through before you sign up. Leaving Medicare while you're still on dialysis is hard, and can mean paying back what it spent."
       ],
-      "sources": ["marketplace", "marketplace-faq", "medicare-esrd"]
+      "sources": [
+        "marketplace",
+        "marketplace-faq",
+        "medicare-esrd"
+      ]
     },
     {
       "id": "medicaid",
@@ -74,15 +235,22 @@
       "short": "Called Medi-Cal in California.",
       "body": [
         "You can have Medicare and Medicaid together. Medicare pays first, and Medicaid can pick up much of what's left, including the 20%.",
-        "From January 2027, many states are adding work rules for some adults on Medicaid. In California, people with Medicare Part A or Part B are exempt. Other states run their own process, so check yours."
+        "From January 2027, many states are adding work rules for some adults on Medicaid. In California, people with Medicare are exempt, and kidney failure is a listed health reason too. Other states run their own process, so check yours."
       ],
       "do": [
         "Apply for Medicare anyway, and tell your Medicaid office when it starts.",
         "Ask about a Medicare Savings Program, which can pay your Medicare premiums.",
         "Open every letter from Medicaid. Missing a deadline can end your coverage."
       ],
-      "sources": ["medicare-booklet", "dhcs-changes"],
-      "more": ["/insurance-california/", "In California? Read the Medi-Cal page"]
+      "sources": [
+        "medicare-booklet",
+        "dhcs-changes",
+        "dhcs-workrules"
+      ],
+      "more": [
+        "/insurance-california/",
+        "In California? Read the Medi-Cal page"
+      ]
     },
     {
       "id": "uninsured",
@@ -98,7 +266,10 @@
         "If you're thinking about home dialysis, ask how soon training could start. Starting in the first three months can remove the wait for Medicare.",
         "If Social Security says you don't have enough work, ask them to check a spouse's or parent's record too."
       ],
-      "sources": ["ssa-credits", "medicare-esrd"]
+      "sources": [
+        "ssa-credits",
+        "medicare-esrd"
+      ]
     },
     {
       "id": "transplant",
@@ -111,89 +282,258 @@
       ],
       "do": [
         "Mark the 36-month date now, and start looking for other coverage six months before.",
+        "If the American Kidney Fund pays your premium, ask them when that ends. It usually stops at the end of the plan year of your transplant.",
         "To sign up for the medicine-only benefit, call Social Security at 1-877-465-0355. You can join at any time.",
         "Never stretch or skip anti-rejection medicines because of cost. Call your transplant team first."
       ],
-      "sources": ["medicare-esrd", "partbid", "cms-esrd"]
+      "sources": [
+        "medicare-esrd",
+        "partbid",
+        "cms-esrd",
+        "akf"
+      ]
     }
   ],
   "costs": [
-    ["Part B premium", "$209.40 a month", "Higher if your income is high. Most people pay nothing for Part A."],
-    ["Part B deductible", "$292 a year", "You pay this before Part B starts paying."],
-    ["Dialysis and doctor visits", "20%", "Your share of the approved cost. Original Medicare has no yearly limit on it."],
-    ["Hospital stay (Part A)", "$1,776", "The deductible for each benefit period, not each year."],
-    ["Part D medicines", "$2,400 at most", "The most you pay in a year for covered drugs. Your plan's own premium is extra."],
-    ["Medicine-only benefit after transplant", "$125.70 a month", "Plus the $292 deductible and 20%."]
+    [
+      "Part B premium",
+      "$209.40 a month",
+      "Higher if your income is high. Most people pay nothing for Part A."
+    ],
+    [
+      "Part B deductible",
+      "$292 a year",
+      "You pay this before Part B starts paying."
+    ],
+    [
+      "Dialysis and doctor visits",
+      "20%",
+      "Your share of the approved cost. Original Medicare has no yearly limit on it."
+    ],
+    [
+      "Hospital stay (Part A)",
+      "$1,776",
+      "The deductible for each benefit period, not each year."
+    ],
+    [
+      "Part D medicines",
+      "$2,400 at most",
+      "The most you pay in a year for covered drugs. Your plan's own premium is extra."
+    ],
+    [
+      "Medicine-only benefit after transplant",
+      "$125.70 a month",
+      "Plus the $292 deductible and 20%."
+    ]
   ],
-  "costSources": ["costs-2027", "ncoa-2027", "partbid", "medicare-booklet"],
+  "costSources": [
+    "costs-2027",
+    "partd-2027",
+    "partbid",
+    "medicare-booklet"
+  ],
   "gap": [
-    ["A job plan", "It pays first for 30 months, then can become your second insurance."],
-    ["Medicaid", "For lower incomes. It can cover the 20% and sometimes your premiums."],
-    ["Medigap", "Extra insurance that pays the 20%. If you're under 65, whether you can buy one depends on your state, and some states leave out people with kidney failure. Ask right away: where it's offered, the window is often the first six months of Part B."],
-    ["Medicare Advantage", "People with kidney failure can join. It has a yearly limit, at most $9,850 in 2027 for covered care in the plan's network. Check that your dialysis center, kidney doctor and transplant center are all in it."]
+    [
+      "A job plan",
+      "It pays first for 30 months, then can become your second insurance."
+    ],
+    [
+      "Medicaid",
+      "For lower incomes. It can cover the 20% and sometimes your premiums."
+    ],
+    [
+      "Medigap",
+      "Extra insurance that pays the 20%. If you're under 65, whether you can buy one depends on your state, and some states leave out people with kidney failure. Ask right away: where it's offered, the window is often the first six months of Part B."
+    ],
+    [
+      "Medicare Advantage",
+      "People with kidney failure can join. It has a yearly limit, at most $9,850 in 2027 for covered care in the plan's network. Check that your dialysis center, kidney doctor and transplant center are all in it. If it's your first time in one, you can go back to Original Medicare within 12 months. Before you join, ask whether you could get Medigap if you leave."
+    ]
   ],
-  "gapSources": ["kff-medigap", "medicare-esrd", "ncoa-2027"],
+  "gapSources": [
+    "kff-medigap",
+    "kff-ma",
+    "medicare-esrd",
+    "medicare-ma"
+  ],
   "help": [
-    ["Your clinic's social worker", "The best first call. They do this every week.", ""],
-    ["Free insurance counselors (SHIP)", "One-on-one Medicare help in every state. They don't sell anything.", "877-839-2675"],
-    ["Social Security", "Where you apply for Medicare because of kidney failure.", "1-800-772-1213"],
-    ["Marketplace", "Questions about HealthCare.gov plans and premium help.", "1-800-318-2596"]
+    [
+      "Your clinic's social worker",
+      "The best first call. They do this every week.",
+      ""
+    ],
+    [
+      "Free insurance counselors (SHIP)",
+      "One-on-one Medicare help in every state. They don't sell anything.",
+      "877-839-2675"
+    ],
+    [
+      "Social Security",
+      "Where you apply for Medicare because of kidney failure.",
+      "1-800-772-1213"
+    ],
+    [
+      "Marketplace",
+      "Questions about HealthCare.gov plans and premium help.",
+      "1-800-318-2596"
+    ]
   ],
-  "helpSources": ["ship", "medicare-esrd"],
+  "helpSources": [
+    "ship",
+    "medicare-esrd"
+  ],
   "california": {
     "sections": [
+      {
+        "id": "both",
+        "title": "If you have Medicare and Medi-Cal",
+        "body": [
+          "This is the strongest cover for the 20%. If you have both, Medicare providers can't bill you for Medicare's deductibles or your 20%, even if they don't take Medi-Cal.",
+          "You can still owe a copay for Part D medicines, a Medi-Cal share of cost if you have one, or care that neither program covers.",
+          "If your income is a little too high for full Medi-Cal, a Medicare Savings Program may still pay your Part B premium. In 2026, the income limit for one person ran up to $21,546 a year, and you may qualify above it because some income isn't counted."
+        ],
+        "do": [
+          "Show both cards every time.",
+          "If you get a bill for the 20%, don't pay it yet. Tell the provider you have Medicare and Medi-Cal.",
+          "If the bills don't stop, call your Medicare Advantage plan or 1-800-633-4227 (Medicare). Still stuck? Call the Medicare Medi-Cal Ombudsman at 1-855-501-3077.",
+          "Ask your county about a Medicare Savings Program. You can apply with the Medi-Cal application."
+        ],
+        "sources": [
+          "dhcs-billing",
+          "dhcs-msp"
+        ]
+      },
       {
         "id": "rides",
         "title": "Rides to dialysis",
         "body": [
           "Medi-Cal covers rides to covered care, including dialysis. There are two kinds.",
-          "A regular ride, by car, taxi or bus, or money back for miles driven in a private car.",
-          "A medical ride, such as a wheelchair van, for people whose health means they can't use ordinary transport. Your doctor has to fill in a form for this one."
+          "A regular ride, by car, taxi or bus. You may also get money back for miles in a private car, if you have no other reasonable way to get there.",
+          "A medical ride, such as a wheelchair van, for people whose health means they can't use ordinary transport. Your doctor has to fill in a form for this one.",
+          "If you have both Medicare and Medi-Cal, Medi-Cal rides still generally cover care that Medicare pays for first, like dialysis. If you're in a Medicare Advantage plan with its own rides, use those first."
         ],
         "do": [
-          "Call the member services number on your health plan card and ask for \"transportation to dialysis\".",
+          "Call the member services number on your health plan card and ask for \"transportation to dialysis\". Call at least five business days ahead.",
+          "No Medi-Cal health plan? Use the request form on the state's transportation page, linked below.",
           "Ask them to book the whole series. Under the state's November 2026 letter, plans must schedule regular visits like dialysis ahead, not ride by ride.",
-          "For a medical ride, ask your doctor for a form that lasts. Plans may accept one for up to 12 months.",
-          "Know the standard: you should arrive at least 15 minutes early and never wait more than two hours for the ride home. If that isn't happening, call the plan and ask for the transportation liaison."
+          "For a medical ride, ask your doctor, nurse practitioner or physician assistant for the form. Plans may accept one for up to 12 months.",
+          "Know the standard: you should arrive at least 15 minutes early. The ride home should come within an hour, and you shouldn't wait more than two.",
+          "If a ride is late or doesn't come, call the plan and ask for the transportation liaison. They must find another ride if they can, or help you rebook. You can also file a grievance."
         ],
-        "sources": ["dhcs-rides-letter", "dhcs-rides"]
+        "sources": [
+          "dhcs-rides-letter",
+          "dhcs-rides",
+          "dhcs-rides-faq"
+        ]
       },
       {
         "id": "medigap",
         "title": "Medigap is hard to get under 65",
         "body": [
-          "California makes insurers offer Medigap to many people under 65 with a disability, but that rule leaves out people who have Medicare because of kidney failure.",
+          "California law makes insurers offer Medigap to many people under 65 who have a disability, but it leaves out people with end-stage renal disease, the official name for kidney failure.",
           "So under 65, the usual ways to cover Medicare's 20% are Medi-Cal, a job plan, or a Medicare Advantage plan. When you turn 65, you get a six-month window to buy any Medigap plan."
         ],
-        "do": ["Call HICAP before you pick a plan. Choosing well the first time matters more here."],
-        "sources": ["kff-medigap", "hicap"]
+        "do": [
+          "Call HICAP before you pick a plan. Choosing well the first time matters more here."
+        ],
+        "sources": [
+          "ca-medigap-law",
+          "kff-medigap",
+          "hicap"
+        ]
       },
       {
         "id": "savings",
         "title": "Savings limits are changing in 2027",
         "body": [
-          "If you get Medi-Cal because you are 65 or older or have a disability, what you own counts. Through June 30, 2027, the limit is $130,000 for one person. The state says it drops to $21,000 for one person, or $31,000 for two, on July 1, 2027.",
-          "Your main home, one vehicle and household items don't count."
+          "If you get Medi-Cal because you are 65 or older or have a disability, what you own counts. The limit now is $130,000 for one person. The state plans to lower it to $21,000 for one person, or $31,000 for two, no sooner than July 1, 2027.",
+          "Your main home, one vehicle and household items don't count.",
+          "Starting Medicare can move you to a different kind of Medi-Cal, where savings may count for the first time."
         ],
-        "do": ["If you're over the new limit, get advice before moving or giving away any money. HICAP or legal aid can help."],
-        "sources": ["dhcs-assets", "dhcs-changes"]
+        "do": [
+          "When Medicare starts, ask your county: \"Will my Medi-Cal change, and will my savings count now?\"",
+          "If you're over the new limit, get advice before moving or giving away any money. HICAP or legal aid can help."
+        ],
+        "sources": [
+          "dhcs-assets",
+          "dhcs-changes",
+          "dhcs-budget"
+        ]
       },
       {
         "id": "work-rules",
         "title": "New work rules from January 2027",
         "body": [
-          "Some adults aged 19 to 64 on Medi-Cal will have to show work, school or volunteering. You're exempt if you have Medicare Part A or Part B, a disability or a serious health condition.",
+          "Some adults aged 19 to 64 on Medi-Cal will have to show work, school or volunteering. You're exempt if you have Medicare Part A or Part B. The state's December 2026 letter also lists end-stage renal disease as an example of a serious condition that exempts you.",
           "Medi-Cal will also pay for fewer past bills: one month before you applied for adults 19 to 64 without children, and two months for everyone else. So apply as soon as you can."
         ],
-        "do": ["If a letter asks about work, don't ignore it. Tell your county you're on dialysis or have a transplant, and ask if you're exempt and how to show it."],
-        "sources": ["dhcs-changes"]
+        "do": [
+          "The state will check its own records first, but don't count on that. If you get a letter or form, answer it by the date shown, usually about 30 days, and say you have kidney failure.",
+          "If you have a transplant, ask whether you're exempt. The state's letter doesn't name transplants."
+        ],
+        "sources": [
+          "dhcs-workrules",
+          "dhcs-changes",
+          "dhcs-budget"
+        ]
       }
     ],
     "help": [
-      ["HICAP", "California's free Medicare counselors.", "1-800-434-0222"],
-      ["Your Medi-Cal plan", "For rides, doctors and problems. The number is on your card.", ""],
-      ["Your clinic's social worker", "For forms, rides and appeals.", ""]
+      [
+        "HICAP",
+        "California's free Medicare counselors.",
+        "1-800-434-0222"
+      ],
+      [
+        "Medicare Medi-Cal Ombudsman",
+        "If you have both and something isn't working.",
+        "1-855-501-3077"
+      ],
+      [
+        "Your Medi-Cal plan",
+        "For rides, doctors and problems. The number is on your card.",
+        ""
+      ],
+      [
+        "Your clinic's social worker",
+        "For forms, rides and appeals.",
+        ""
+      ]
     ],
-    "helpSources": ["hicap", "dhcs-rides"]
-  }
+    "helpSources": [
+      "hicap",
+      "dhcs-billing",
+      "dhcs-rides"
+    ]
+  },
+  "extras": [
+    [
+      "Help paying premiums",
+      "The American Kidney Fund can pay premiums for people on dialysis, including Part B, Medigap, Medicare Advantage, job plans and COBRA. It has income and savings limits, and doesn't cover copays or Part D. Call 800-795-3226 or ask your social worker."
+    ],
+    [
+      "Disability income",
+      "If you can't work, ask Social Security. Ongoing dialysis is on its list of qualifying conditions, and so is the first year after a transplant. Work and income rules still apply."
+    ],
+    [
+      "Veterans",
+      "The VA can help pay for kidney failure treatment. Call 1-800-827-1000."
+    ],
+    [
+      "Travel",
+      "Ask your center to book dialysis where you're going, and start early. Medicare Advantage HMOs cover dialysis when you're away for a short time, even out of network. Medicare generally doesn't pay outside the US."
+    ]
+  ],
+  "extrasSources": [
+    "akf",
+    "ssa-disability",
+    "dci",
+    "medicare-booklet",
+    "medicare-ma"
+  ],
+  "advice": "Your dialysis company may have its own insurance staff. They can be a real help with forms. But private insurance often pays dialysis companies more than Medicare does, and two of the largest companies reportedly give most of the American Kidney Fund's money. The choice of insurance is yours, so check big decisions with a free SHIP counselor, who has nothing to sell.",
+  "adviceSources": [
+    "court-akf",
+    "ship"
+  ]
 }

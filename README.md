@@ -59,7 +59,8 @@ Every block lists its sources, and the build fails on an unknown source id.
 
 Update it each year when CMS announces costs (October or November): check each source,
 then change `costs`, `costYear`, `checked` and `reviewed`. The build warns when `costYear` is past.
-Known 2027 dates: Medi-Cal's savings limit changes July 1, 2027.
+Known 2027 dates: Medi-Cal's savings limit is due to change no sooner than July 1, 2027.
+For California, check that DHCS letters are still in force (APL 26-021 on rides, ACWDL 26-29 on work rules).
 
 ## Visit counter (site only)
 
