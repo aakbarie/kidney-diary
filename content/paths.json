@@ -3,6 +3,7 @@
   "paths": [
     {
       "slug": "ckd",
+      "insurance": ["/insurance/", "Kidney failure can qualify you for Medicare at any age. It helps to know the rules before you need them."],
       "signs": "all",
       "title": "Kidney disease before dialysis",
       "short": "Stages, eGFR, and what helps slow it down.",
@@ -32,6 +33,7 @@
     },
     {
       "slug": "pd",
+      "insurance": ["/insurance/#dates", "Training for home dialysis in the first three months can start Medicare sooner."],
       "signs": "pd",
       "title": "Home peritoneal dialysis (PD)",
       "short": "Dialysis at home, overnight on a cycler or with daytime exchanges.",
@@ -63,6 +65,7 @@
     },
     {
       "slug": "hd",
+      "insurance": ["/insurance/#dates", "Medicare usually starts in the fourth month of dialysis, but you have to apply."],
       "signs": "hd",
       "title": "Hemodialysis (HD), home or in-center",
       "short": "Dialysis through a machine, in a center or at home.",
@@ -93,6 +96,7 @@
     },
     {
       "slug": "transplant",
+      "insurance": ["/insurance/#transplant", "Medicare for kidney failure ends 36 months after a transplant. Plan for it early."],
       "signs": "tx",
       "title": "Life with a kidney transplant",
       "short": "Medicines on time, labs, and watching for rejection.",
@@ -123,6 +127,7 @@
     },
     {
       "slug": "caregivers",
+      "insurance": ["/insurance/", "Paperwork is one of the best things to take off someone's plate."],
       "signs": "all",
       "title": "For caregivers",
       "short": "For the partners, parents and children who help.",
