@@ -62,6 +62,8 @@ const fragments = {
   INS_YEAR: String(ins.costYear),
   INS_COSTS: insRows(ins.costs) + insSources(ins.costSources),
   INS_GAP: insRows(ins.gap) + insSources(ins.gapSources),
+  INS_EXTRAS: insRows(ins.extras) + insSources(ins.extrasSources),
+  INS_ADVICE: `<section class="card ask"><h3>Who is giving you advice?</h3><p>${esc(ins.advice)}</p>${insSources(ins.adviceSources)}</section>`,
   INS_HELP: insHelp(ins.help, ins.helpSources),
   INS_CA: ins.california.sections.map((t) => `<section class="card" id="${esc(t.id)}"><h2>${esc(t.title)}</h2>${insTopic(t)}</section>`).join('\n'),
   INS_CA_HELP: insHelp(ins.california.help, ins.california.helpSources),

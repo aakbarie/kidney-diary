@@ -106,6 +106,34 @@
     "ssa-payer": [
       "Social Security manual: Medicare as second payer",
       "https://secure.ssa.gov/poms.nsf/lnx/0600620177"
+    ],
+    "dol-cobra": [
+      "US Labor Department: COBRA questions",
+      "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers"
+    ],
+    "scotus-dialysis": [
+      "US Supreme Court: Marietta v. DaVita, 2022 (PDF)",
+      "https://www.supremecourt.gov/opinions/21pdf/20-1641_3314.pdf"
+    ],
+    "akf": [
+      "American Kidney Fund: 2026 premium help handbook (PDF)",
+      "https://www.kidneyfund.org/sites/default/files/media/documents/AKF-HIPP-Patient-Handbook-1-6-2026.pdf"
+    ],
+    "court-akf": [
+      "US Court of Appeals: Doe v. Bonta, 2026 (PDF)",
+      "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/04/07/24-3700.pdf"
+    ],
+    "ssa-disability": [
+      "Social Security: Kidney conditions and disability",
+      "https://www.ssa.gov/disability/professionals/bluebook/6.00-Genitourinary-Adult.htm"
+    ],
+    "medicare-ma": [
+      "Medicare booklet: Medicare Advantage plans (PDF)",
+      "https://www.medicare.gov/publications/12026-understanding-medicare-advantage-plans.pdf"
+    ],
+    "dci": [
+      "Dialysis Clinic, Inc.: Financial resources",
+      "https://www.dciinc.org/financial-concerns"
     ]
   },
   "short": [
@@ -159,22 +187,26 @@
       "title": "I have insurance through a job",
       "short": "Yours or a family member's, including COBRA.",
       "body": [
-        "Your job plan pays first for 30 months. The size of the employer doesn't matter. The plan can't drop you or charge you more because of kidney failure.",
+        "Your job plan pays first for 30 months. The size of the employer doesn't matter. The plan can't drop you or charge you more because of kidney failure. But it can cover dialysis poorly, as long as the limits are the same for everyone on the plan.",
         "You can take Medicare now as second insurance, which can help with deductibles and copays, or wait. What matters most is how you wait.",
         "If you already had Medicare because of age or a disability, different rules can apply. Ask Social Security or a free counselor which plan pays first."
       ],
       "do": [
+        "Ask your plan: \"Is my dialysis center in network, and are there any limits on dialysis coverage?\" The answer can decide whether you want Medicare now.",
         "Take Part A and Part B together, or wait on both. Taking Part A alone can mean you have to wait for a set time of year to add Part B, with a gap and a penalty.",
         "If a transplant is likely, make sure you have Part A by the transplant date. Without it, Part B won't cover your anti-rejection medicines later.",
-        "If you have COBRA, ask the plan before you sign up for Medicare. Joining Medicare can end COBRA.",
-        "Put the end of your 30 months on a calendar and have both parts in place before then."
+        "Leaving your job? You have 60 days to choose COBRA. It usually lasts up to 18 months, or up to 29 if Social Security finds you disabled in time. If you have COBRA, ask the plan before you sign up for Medicare, because joining Medicare can end it.",
+        "Put the end of your 30 months on a calendar and have both parts in place before then.",
+        "Don't drop any insurance until you've talked it through with a social worker or free counselor."
       ],
       "sources": [
         "cms-esrd",
         "ssa-coord",
         "mi-30",
         "medicare-booklet",
-        "ssa-payer"
+        "ssa-payer",
+        "dol-cobra",
+        "scotus-dialysis"
       ]
     },
     {
@@ -250,13 +282,15 @@
       ],
       "do": [
         "Mark the 36-month date now, and start looking for other coverage six months before.",
+        "If the American Kidney Fund pays your premium, ask them when that ends. It usually stops at the end of the plan year of your transplant.",
         "To sign up for the medicine-only benefit, call Social Security at 1-877-465-0355. You can join at any time.",
         "Never stretch or skip anti-rejection medicines because of cost. Call your transplant team first."
       ],
       "sources": [
         "medicare-esrd",
         "partbid",
-        "cms-esrd"
+        "cms-esrd",
+        "akf"
       ]
     }
   ],
@@ -313,13 +347,14 @@
     ],
     [
       "Medicare Advantage",
-      "People with kidney failure can join. It has a yearly limit, at most $9,850 in 2027 for covered care in the plan's network. Check that your dialysis center, kidney doctor and transplant center are all in it."
+      "People with kidney failure can join. It has a yearly limit, at most $9,850 in 2027 for covered care in the plan's network. Check that your dialysis center, kidney doctor and transplant center are all in it. If it's your first time in one, you can go back to Original Medicare within 12 months. Before you join, ask whether you could get Medigap if you leave."
     ]
   ],
   "gapSources": [
     "kff-medigap",
     "kff-ma",
-    "medicare-esrd"
+    "medicare-esrd",
+    "medicare-ma"
   ],
   "help": [
     [
@@ -470,5 +505,35 @@
       "dhcs-billing",
       "dhcs-rides"
     ]
-  }
+  },
+  "extras": [
+    [
+      "Help paying premiums",
+      "The American Kidney Fund can pay premiums for people on dialysis, including Part B, Medigap, Medicare Advantage, job plans and COBRA. It has income and savings limits, and doesn't cover copays or Part D. Call 800-795-3226 or ask your social worker."
+    ],
+    [
+      "Disability income",
+      "If you can't work, ask Social Security. Ongoing dialysis is on its list of qualifying conditions, and so is the first year after a transplant. Work and income rules still apply."
+    ],
+    [
+      "Veterans",
+      "The VA can help pay for kidney failure treatment. Call 1-800-827-1000."
+    ],
+    [
+      "Travel",
+      "Ask your center to book dialysis where you're going, and start early. Medicare Advantage HMOs cover dialysis when you're away for a short time, even out of network. Medicare generally doesn't pay outside the US."
+    ]
+  ],
+  "extrasSources": [
+    "akf",
+    "ssa-disability",
+    "dci",
+    "medicare-booklet",
+    "medicare-ma"
+  ],
+  "advice": "Your dialysis company may have its own insurance staff. They can be a real help with forms. But private insurance often pays dialysis companies more than Medicare does, and two of the largest companies reportedly give most of the American Kidney Fund's money. The choice of insurance is yours, so check big decisions with a free SHIP counselor, who has nothing to sell.",
+  "adviceSources": [
+    "court-akf",
+    "ship"
+  ]
 }
